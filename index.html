@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meteo App</title>
+
+  <!-- Axios CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Search -->
+    <form id="search-form" class="search-box">
+      <input type="text" id="search-input" placeholder="Enter a city..." />
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Weather Card -->
+    <div class="weather-card">
+
+      <h1 id="current-city">Paris</h1>
+      <p id="current-date">2/16/2026</p>
+      <p id="weather-description">Cloudy</p>
+
+      <div class="weather-main">
+        <div class="weather-info">
+          <p>
+            Humidity: <span id="humidity"></span>% ,
+            Wind: <span id="wind-speed"></span>km/h
+          </p>
+        </div>
+
+        <div class="temp-section">
+          <h1><span id="current-temperature">🌥️</span>°C</h1>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>
+          This project is coded by 
+          <a href="https://github.com/Aoko22" target="_blank">Aoko22</a>, 
+          is on
+           <a href="https://github.com/Aoko22" target="_blank">Github</a>, 
+            and hosted on
+          <a href="https://github.com/Aoko22" target="_blank">Netlify</a>, 
+        </p>
+      </footer>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
